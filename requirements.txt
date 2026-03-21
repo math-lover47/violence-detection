@@ -1,7 +1,10 @@
-torch
-torchvision
-opencv-python
-numpy
-scikit-learn
-safetensors
-
+albumentations==2.0.8
+matplotlib==3.10.8
+numpy==2.4.3
+opencv-python==4.13.0.92
+safetensors==0.7.0
+scikit-learn==1.7.2
+seaborn==0.13.2
+torch==2.6.0
+torchvision==0.21.0
+tqdm==4.67.3
